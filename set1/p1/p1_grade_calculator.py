@@ -1,3 +1,9 @@
+# Full Name: Raphael Russel T. Rico
+# Section: IV-BSIT B
+# Activity: Set 1 - P1: Student Grade Calculator
+# Date: November 22, 2026
+
+
 def enter_grades():
     grades = []
 
