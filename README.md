@@ -231,6 +231,93 @@ Through these activities, I practiced and developed my understanding of:
 
 ---
 
+
+# SET 2 – Advanced Python Concepts
+
+This section contains the activities for Set 2 of ELEC 4 – Python Programming. These activities demonstrate file handling, recursion, object-oriented programming, inheritance, and polymorphism using Python.
+
+## Project Folder Structure
+
+```text
+ELEC-4-Python-Rico/
+│
+├── README.md
+├── .gitignore
+│
+├── set1/
+│   ├── p1/
+│   ├── p2/
+│   ├── p3/
+│   └── p4/
+│
+└── set2/
+    ├── p5/
+    │   ├── p5_file_system.py
+    │   ├── students.txt
+    │   └── screenshots/
+    │
+    ├── p6/
+    │   ├── p6_recursion.py
+    │   └── screenshots/
+    │
+    ├── p7/
+    │   ├── p7_classes.py
+    │   └── screenshots/
+    │
+    └── p8/
+        ├── p8_inheritance.py
+        └── screenshots/
+```
+
+## P5 – Student Information File System
+
+**Topics:** File Reading, Writing, Appending, and Exception Handling
+
+A menu-driven student information system that allows users to add, display, search, and update student records. It uses text file handling to save student information and retrieve existing records even after the program is closed and reopened.
+
+**Files:**
+- `p5_file_system.py` – Main Python program
+- `students.txt` – Stores student records
+- `screenshots/` – Contains screenshots of program execution
+
+## P6 – Recursion Toolkit
+
+**Topics:** Recursion and Recursive Functions
+
+A menu-driven program that demonstrates four recursive functions: factorial, Fibonacci sequence, sum of numbers, and recursive search. Each function uses base cases and recursive calls to solve problems.
+
+**Files:**
+- `p6_recursion.py` – Main Python program
+- `screenshots/` – Contains screenshots of program execution
+
+## P7 – Classes and Objects
+
+**Topics:** Classes, Objects, Encapsulation, Getters, and Setters
+
+A student and section management program that demonstrates object-oriented programming. It uses a Student class to create and manage student objects, including displaying and updating student information. It also implements a private attribute with a validated getter and setter, while the Section class manages multiple Student objects.
+
+**Files:**
+- `p7_classes.py` – Main Python program
+- `screenshots/` – Contains screenshots of program execution
+
+## P8 – Inheritance and Polymorphism
+
+**Topics:** Inheritance, Parent and Child Classes, `super()`, and Method Overriding
+
+A program that demonstrates inheritance through a Person parent class and Student and Teacher child classes. It uses `super()` to initialize inherited attributes and method overriding to provide different implementations of the `introduce()` method. Polymorphism is demonstrated by calling the same method on different objects.
+
+**Files:**
+- `p8_inheritance.py` – Main Python program
+- `screenshots/` – Contains screenshots of program execution
+
+---
+
+**Technologies Used:**
+- Python
+- Visual Studio Code
+- PowerShell
+
+
 **Submitted by:**  
 Raphael Russel T. Rico  
 IV-BSIT B
